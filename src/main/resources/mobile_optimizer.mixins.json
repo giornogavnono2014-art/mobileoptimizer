@@ -1,1 +1,14 @@
-
+  "required": false,
+  "package": "com.mobileoptimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderDispatcherMixin",
+    "ParticleManagerMixin",
+    "AbstractSignBlockEntityRendererMixin",
+    "BackgroundRendererMixin",
+    "SpriteAtlasTextureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
